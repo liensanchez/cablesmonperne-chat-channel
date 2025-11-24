@@ -1,0 +1,3 @@
+widget-code=alien_chat_channel
+secret-key=WBiyOXVeTze6XIqnMXA7G8pHNTGg5UnehvHjhnEVhVm8P1tl1DhqvquCoRdtfmqy
+integration-id=0f220421-3e73-4508-acfc-5ee156684d70
